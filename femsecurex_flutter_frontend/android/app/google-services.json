@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "2012108626",
+    "project_id": "femx-68df8",
+    "storage_bucket": "femx-68df8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2012108626:android:43f60edb55234d20b50c8b",
+        "android_client_info": {
+          "package_name": "com.fem.femsecurex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPzpwc_uDil3VvtyUn2ig-_sW_W4md8uU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

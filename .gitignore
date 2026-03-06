@@ -1,0 +1,31 @@
+# Flutter / Dart
+.dart_tool/
+.pub-cache/
+.pub/
+*.iml
+.packages
+build/
+*.lock
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs (all modules)
+femsecurex_flutter_frontend/build/
+femsecurex_flutter_frontend/.dart_tool/
+femsecurex_flutter_frontend/android/app/debug/
+femsecurex_flutter_frontend/android/app/profile/
+femsecurex_flutter_frontend/android/app/release/
+femsecurex_flutter_frontend/ios/Flutter/.last_build_id
+
+# Optional: keep google-services.json in repo (uncomment next line to ignore it)
+# femsecurex_flutter_frontend/android/app/google-services.json

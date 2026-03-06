@@ -1,0 +1,20 @@
+name: femsecurex_ai_modules
+description: AI modules (voice panic, danger prediction, etc.) for FemSecureX.
+publish_to: "none"
+version: 0.0.1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  record: ^6.2.0
+  tflite_flutter: ^0.12.1
+
+flutter:
+  uses-material-design: false
+  assets:
+    - assets/models/panic_voice_model.tflite
+
